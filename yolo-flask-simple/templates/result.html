@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>탐지 결과</title>
+</head>
+<body>
+    <h2>탐지 결과</h2>
+    <p>원본 이미지</p>
+    <img src="{{ url_for('static', filename='uploads/' + orig) }}" width="400"><br>
+    <p>탐지된 이미지</p>
+    <img src="{{ url_for('static', filename='uploads/' + result) }}" width="400"><br>
+    <a href="/">다시 시도</a>
+</body>
+</html>
